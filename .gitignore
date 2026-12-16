@@ -1,0 +1,13 @@
+.vs/
+.vscode/
+bin/
+obj/
+**/App_Data/*.db
+**/App_Data/*.db-shm
+**/App_Data/*.db-wal
+*.user
+*.suo
+.env
+.env.*
+RENDER_DEPLOYMENT_HANDOFF.txt
+TRANSFER_REPORT.txt

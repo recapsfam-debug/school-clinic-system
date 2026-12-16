@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: school-clinic-system
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: CLINIC_ADMIN_USERNAME
+        value: admin
+      - key: CLINIC_ADMIN_PASSWORD
+        sync: false
+      - key: CLINIC_ADMIN_NAME
+        value: Clinic Admin
